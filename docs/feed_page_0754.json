@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "built_at": "2026-12-16T08:03:44+09:00",
+  "built_at": "2026-12-16T08:47:31+09:00",
   "page": 754,
   "page_size": 20,
-  "count": 16,
+  "count": 18,
   "items": [
     {
       "collected_at": "2026-10-14T08:05:05+09:00",
@@ -388,6 +388,54 @@
       "title_ko": "폴 베탠니 무서운 사진 벽에 붙이고 비전퀘스트 연기 준비한 배우",
       "title_original": "Ruaridh Mollica y su preparación para \"VisionQuest\": \"Puse una foto demoníaca de Paul Bettany en mi pared\"",
       "triviality_score": 5
+    },
+    {
+      "collected_at": "2026-10-14T06:14:32+09:00",
+      "country": "CZ",
+      "country_ko": "체코",
+      "fallback_reason": "",
+      "id": "f1743fd3022b",
+      "image_url": "https://www.onetz.de/f/ic/og-pl/articlemedia/2023/08/09/d901f19a-f927-4cf6-9726-98583a657f43.jpg",
+      "lang_original": "de",
+      "lat": 49.5125,
+      "lon": 12.6764,
+      "processed_at": "2026-12-16T08:46:46+09:00",
+      "provider_used": "opencode",
+      "raw_excerpt": "Der Grabstein der Familie Lampl ist unter all dem Schutt in der Schlucht in Rybnik (Waier) gut erhalten. Peter Lampl ist einer der Motoren im Heimatmuseum Stadlern. Die Antreiber bei der Friedhofssanierung sitzen aber woanders.",
+      "region": "Plzeň Region",
+      "source_name": "Onetz",
+      "source_type": "google",
+      "source_url": "https://www.onetz.de/oberpfalz/stadlern/friedhofssanierung-deutsche-vergangenheit-tschechischen-schutt-holen-id4296340.html",
+      "summary_en": "In Rybnik (Waier) in Czechia, the Lampl family gravestone is still well preserved under rubble in a ravine. Peter Lampl is one of the active members of the local history museum in Stadlern, Germany. The main leaders of the cemetery cleanup are based elsewhere.",
+      "summary_ko": "체코 Rybnik(Waier) 마을의 협곡 잔해 아래에서 Lampl 가족의 묘비가 잘 보존된 채로 남아 있습니다. Peter Lampl 씨는 독일 Stadlern 향토 박물관에서 활동하는 사람 중 한 명입니다. 하지만 묘지 정리 일을 이끄는 사람들은 다른 곳에 있습니다.",
+      "title_en": "Old German gravestones saved from rubble in a Czech village",
+      "title_ko": "체코 마을 잔해에서 발견된 오래된 독일 가족 묘비",
+      "title_original": "Friedhofssanierung: Deutsche Vergangenheit aus dem tschechischen Schutt holen - Onetz",
+      "triviality_score": 4
+    },
+    {
+      "collected_at": "2026-10-14T08:07:22+09:00",
+      "country": "BR",
+      "country_ko": "브라질",
+      "fallback_reason": "",
+      "id": "e407c7b5ce32",
+      "image_url": "https://imagens.ebc.com.br/RmQ9yZBg7rc2znQ6i_VCaMSj0dk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/abr150513_tng4489.jpg?itok=hLebSxaU",
+      "lang_original": "pt",
+      "lat": -22.9121,
+      "lon": -43.2302,
+      "processed_at": "2026-12-16T08:47:13+09:00",
+      "provider_used": "opencode",
+      "raw_excerpt": "A primeira partida entre Vasco da Gama e Boca Juniors será nesta terça-feira, às 21h30 (horário de Brasília), na Bombonera, em Buenos Aires, válida pelo jogo de ida das semifinais da Copa Sul-Americana. A semifinal está marcada para 20 de outubro, às 21h30.",
+      "region": "Rio de Janeiro",
+      "source_name": "Agencia Brasil",
+      "source_type": "rss",
+      "source_url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-10/justica-determina-que-vasco-e-boca-juniors-joguem-no-maracana",
+      "summary_en": "A court in Brazil decided that Vasco da Gama and Boca Juniors must play their game at the Maracana stadium in Rio de Janeiro. The first semifinal match will take place on Tuesday in Buenos Aires, and the return match is planned for October 20.",
+      "summary_ko": "브라질 법원이 바스쿠 다 가마와 보카 주니어스의 경기를 리우데자네이루 마라카낭 경기장에서 치르라고 결정했습니다. 첫 준결승전은 화요일 부에노스아이레스에서 열리며, 두 번째 경기는 10월 20일로 예정되어 있습니다.",
+      "title_en": "Court orders Vasco and Boca Juniors to play at Maracana",
+      "title_ko": "법원, 바스쿠 다 가마와 보카 주니어스 마라카낭 경기 명령",
+      "title_original": "Justiça determina que Vasco e Boca Juniors joguem no Maracanã",
+      "triviality_score": 3
     }
   ]
 }
