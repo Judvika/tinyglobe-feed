@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "built_at": "2026-12-27T10:23:09+09:00",
+  "page": 761,
+  "page_size": 20,
+  "count": 1,
+  "items": [
+    {
+      "collected_at": "2026-10-15T12:06:40+09:00",
+      "country": "CL",
+      "country_ko": "칠레",
+      "fallback_reason": "",
+      "id": "9d3adbed7dd5",
+      "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261014/imag/foto_0000008520261014224034.jpg",
+      "lang_original": "es",
+      "lat": -33.4637,
+      "lon": -70.6106,
+      "processed_at": "2026-12-27T10:22:54+09:00",
+      "provider_used": "opencode",
+      "raw_excerpt": "[Fotos] BTS iluminó el Estadio Nacional en su regreso a Chile",
+      "region": "Santiago",
+      "source_name": "Cooperativa",
+      "source_type": "rss",
+      "source_url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/bts-ilumino-el-estadio-nacional-en-su-regreso-a-chile/2026-10-14/224034.html",
+      "summary_en": "The K-pop group BTS held a concert at the National Stadium in Chile. Fans gathered to enjoy the show and welcome the group back.",
+      "summary_ko": "K팝 그룹 BTS가 칠레 국립경기장에서 공연을 열었습니다. 팬들이 모여 공연을 즐기며 그룹의 복귀를 환영했습니다.",
+      "title_en": "BTS lights up National Stadium on return to Chile",
+      "title_ko": "BTS, 칠레 복귀 공연으로 국립경기장 밝히다",
+      "title_original": "BTS iluminó el Estadio Nacional en su regreso a Chile",
+      "triviality_score": 3
+    }
+  ]
+}
