@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "built_at": "2026-12-28T08:04:14+09:00",
-  "total_items": 15201,
+  "built_at": "2026-12-28T10:17:44+09:00",
+  "total_items": 15207,
   "page_size": 20,
   "total_pages": 761,
   "seed": "stable",
@@ -3809,7 +3809,7 @@
     {
       "page": 761,
       "file": "feed_page_0761.json",
-      "count": 1
+      "count": 7
     }
   ]
 }
